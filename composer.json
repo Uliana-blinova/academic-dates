@@ -1,0 +1,24 @@
+{
+    "name": "uliana-blinova/academic-dates",
+    "description": "Utilities for academic calendar and date handling in Russian locale",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Uliana Blinova",
+            "email": "ulanablinova0@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^8.0"
+    },
+    "autoload": {
+    "psr-4": {
+      "AcademicDates\\": "src/"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+}
+}
